@@ -1,0 +1,489 @@
+{
+  "id": "6f51daf2-b11c-4826-9dd0-d7a7d0b6145f",
+  "status": "completed",
+  "query": {
+    "fullName": "John Smith",
+    "dateOfBirth": "1985-06-15",
+    "country": "US",
+    "type": "individual",
+    "screeningType": "combined"
+  },
+  "result": {
+    "riskLevel": "critical",
+    "riskScore": 100,
+    "matchCount": 20,
+    "matches": [
+      {
+        "entityId": "Q6258296",
+        "entityName": "John Smith",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u03a4\u03b6\u03bf\u03bd \u03a3\u03bc\u03b9\u03b8",
+          "\u099c\u09a8 \u09b8\u09cd\u09ae\u09bf\u09a5",
+          "\u062c\u0648\u0646 \u0633\u0645\u064a\u062b",
+          "\u0414\u0436\u043e\u043d \u0421\u043c\u0438\u0442",
+          "\u7d04\u7ff0\u00b7\u53f2\u5bc6\u65af",
+          "\u099c\u09a8 \u09b8\u09cd\u09ae\u09bf\u09a5",
+          "\u062c\u0648\u0646 \u0633\u0645\u064a\u062b",
+          "John William Patrick Smith",
+          "\u0414\u0436\u043e\u043d \u0421\u043c\u0438\u0442",
+          "\u7d04\u7ff0\u00b7\u53f2\u5bc6\u65af"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "PEP/NG/0011484",
+        "entityName": "JOHN SMITH",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "ng_pep",
+        "categories": [
+          "pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "SMITH, JOHN"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [
+          "NIGERIA-PEP"
+        ],
+        "remarks": "Appointed Political Officer; Previous: CHIEF JUSTICE OF NIGERIA",
+        "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-0_pci6BoFHpxfPXbDeMD53jvti_TmovR406JK-Z-9lYPCqbUmTk6vZC0hTSRFxHYGTzJJyFRDCxz/pub",
+        "identifiers": [
+          {
+            "type": "pepId",
+            "value": "PEP/NG/0011484"
+          }
+        ]
+      },
+      {
+        "entityId": "Q6258298",
+        "entityName": "John Smith",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u03a4\u03b6\u03bf\u03bd \u03a3\u03bc\u03b9\u03b8",
+          "\u099c\u09a8 \u09b8\u09cd\u09ae\u09bf\u09a5",
+          "\u062c\u0648\u0646 \u0633\u0645\u064a\u062b",
+          "\u0414\u0436\u043e\u043d \u0421\u043c\u0438\u0442"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "ng-chip-pep-ng-0011484",
+        "entityName": "JOHN SMITH",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "NK-8RY7fjGYNWTcysSv4MZZC4",
+        "entityName": "JOHN D SMITH",
+        "entityType": "Person",
+        "matchScore": 0.84615386,
+        "matchType": "fuzzy",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [
+          "us"
+        ],
+        "aliases": [
+          "John D. Smith"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "US-HHS-OIG",
+          "Reciprocal"
+        ],
+        "remarks": "Reason: 1128b14 | Authority: Department of Health and Human Services Office of Inspector General | Listed: 2003-04-20 /// Authority: Department of Human Services | Listed: 2003-04-20 /// Authority: HHS | Program: Reciprocal | Provisions: Prohibition/Restriction | Listed: 2003-08-04 | Summary: Excluded by the Department of Health and Human Services from participation in all Federal health care programs pursuant to 42 U.S.C. \u00a7 1320a-7 or other sections of the Social Security Act, as amended and codified in Chapter 7 of Title 42 of the United States Code (the scope and effect of Federal health care program exclusions is described in 42 C.F.R. \u00a7 1001.1901)."
+      },
+      {
+        "entityId": "Q6254008",
+        "entityName": "John R. Smith",
+        "entityType": "Person",
+        "matchScore": 0.84615386,
+        "matchType": "fuzzy",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0648\u0646 \u0631. \u0633\u0645\u064a\u062b",
+          "\u099c\u09a8 \u0986\u09b0 \u09b8\u09cd\u09ae\u09bf\u09a5",
+          "\u0414\u0436\u043e\u043d \u0420. \u0421\u043c\u0438\u0442",
+          "\u062c\u0627\u0646 \u0622\u0631. \u0627\u0633\u0645\u06cc\u062a",
+          "John Smith"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "ru-mfa-194c6a917610227414184666b84b05cfabbabf4f",
+        "entityName": "John L. Smith",
+        "entityType": "Person",
+        "matchScore": 0.84615386,
+        "matchType": "fuzzy",
+        "dataset": "opensanctions",
+        "categories": [
+          "sanction.counter"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u0414\u0436\u043e\u043d \u0421\u041c\u0418\u0422"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": [
+          "RU-MFA"
+        ],
+        "remarks": "Authority: \u041c\u0438\u043d\u0438\u0441\u0442\u0435\u0440\u0441\u0442\u0432\u043e \u0438\u043d\u043e\u0441\u0442\u0440\u0430\u043d\u043d\u044b\u0445 \u0434\u0435\u043b \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0439 \u0424\u0435\u0434\u0435\u0440\u0430\u0446\u0438\u0438"
+      },
+      {
+        "entityId": "NK-8RY7fjGYNWTcysSv4MZZC4",
+        "entityName": "John D. Smith",
+        "entityType": "Person",
+        "matchScore": 0.84615386,
+        "matchType": "fuzzy",
+        "dataset": "us_sam_exclusions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [
+          "us"
+        ],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "us_sam_exclusions"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/NK-8RY7fjGYNWTcysSv4MZZC4/"
+      },
+      {
+        "entityId": "PEP/NG/0011484",
+        "entityName": "SIR JOHN SMITH",
+        "entityType": "Person",
+        "matchScore": 0.78571427,
+        "matchType": "fuzzy",
+        "dataset": "nigeria_pep",
+        "categories": [
+          "pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "JOHN SMITH"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [
+          "NG-PEP"
+        ],
+        "remarks": "Classification: Appointed Political Officer"
+      },
+      {
+        "entityId": "us-fed-excl-john-smithey-70570-opelousas",
+        "entityName": "John Smithey",
+        "entityType": "Person",
+        "matchScore": 0.71428573,
+        "matchType": "fuzzy",
+        "dataset": "us_sam_exclusions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [
+          "us"
+        ],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "us_sam_exclusions"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/us-fed-excl-john-smithey-70570-opelousas/"
+      },
+      {
+        "entityId": "us-fed-excl-john-smithey-70570-opelousas",
+        "entityName": "JOHN SMITHEY",
+        "entityType": "Person",
+        "matchScore": 0.71428573,
+        "matchType": "fuzzy",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "US-HHS-OIG",
+          "Reciprocal"
+        ],
+        "remarks": "Reason: 1128b4 | Authority: Department of Health and Human Services Office of Inspector General | Listed: 2001-04-19 /// Authority: OPM | Program: Reciprocal | Provisions: Ineligible (Proceedings Completed) | Listed: 2001-08-02 /// Authority: HHS | Program: Reciprocal | Provisions: Prohibition/Restriction | Listed: 2001-07-05 | Summary: Excluded by the Department of Health and Human Services from participation in all Federal health care programs pursuant to 42 U.S.C. \u00a7 1320a-7 or other sections of the Social Security Act, as amended and codified in Chapter 7 of Title 42 of the United States Code (the scope and effect of Federal health care program exclusions is described in 42 C.F.R. \u00a7 1001.1901)."
+      },
+      {
+        "entityId": "us-medmi-4ecdce0899b164266d3971260893de2017dd09ef",
+        "entityName": "Johnell Smith",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [],
+        "remarks": "Authority: Michigan Department of Health & Human Services | Listed: 2018-04-25"
+      },
+      {
+        "entityId": "lv-0e0d2378233a4bdeb218dffef3009e1d0dc996b1",
+        "entityName": "Smith Steven John",
+        "entityType": "Person",
+        "matchScore": 0.64705884,
+        "matchType": "phonetic",
+        "dataset": "lv_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "lv_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/lv-0e0d2378233a4bdeb218dffef3009e1d0dc996b1/",
+        "identifiers": [
+          {
+            "type": "id_number",
+            "value": "326110-*****"
+          }
+        ]
+      },
+      {
+        "entityId": "Q6260110",
+        "entityName": "John T. Smithee",
+        "entityType": "Person",
+        "matchScore": 0.625,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0648\u0646 \u062a\u0649. \u0633\u0645\u064a\u062b\u0649"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q3187208",
+        "entityName": "Joy Smith",
+        "entityType": "Person",
+        "matchScore": 0.61538464,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u0414\u0436\u043e\u0439 \u0421\u043c\u0438\u0442",
+          "\u0686\u0648\u0649 \u0633\u0645\u064a\u062b",
+          "Joy Ann Smith",
+          "SMITH, Joy, B.Ed., M.Ed.(Hons.)",
+          "\u0414\u0436\u043e\u0439 \u0421\u043c\u0438\u0442",
+          "Joy, B.Ed., M.Ed.(Hons.) SMITH"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "NK-dMUdYJEKUmyvnphXeGdpL3",
+        "entityName": "Joy Smith",
+        "entityType": "Person",
+        "matchScore": 0.61538464,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "US-HHS-OIG",
+          "Reciprocal"
+        ],
+        "remarks": "Reason: 1128a2 | Authority: Department of Health and Human Services Office of Inspector General | Listed: 2017-07-20 /// Authority: Ohio Department of Medicaid | Listed: 2017-07-20 /// Authority: HHS | Program: Reciprocal | Provisions: Prohibition/Restriction | Listed: 2017-07-20 | Summary: Excluded by the Department of Health and Human Services pursuant to section 1128 or other sections of the Social Security Act from participation in all Federal health care programs (the scope and effect of Federal health care program exclusions is described in 42 C.F.R. section 1001.1901)."
+      },
+      {
+        "entityId": "Q6212404",
+        "entityName": "Joe Smith",
+        "entityType": "Person",
+        "matchScore": 0.61538464,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0648 \u0627\u0633\u0645\u06cc\u062a",
+          "\u062c\u0648 \u0633\u0645\u064a\u062b",
+          "\u099c\u09cb \u09b8\u09cd\u09ae\u09bf\u09a5",
+          "\u0414\u0436\u043e \u0421\u043c\u0438\u0442"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "us-medmi-fe6e8be3112e6c8add43130ed7121aff84514b8a",
+        "entityName": "Joe Smith",
+        "entityType": "Person",
+        "matchScore": 0.61538464,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [],
+        "remarks": "Authority: Michigan Department of Health & Human Services | Listed: 2015-03-25"
+      },
+      {
+        "entityId": "NK-dMUdYJEKUmyvnphXeGdpL3",
+        "entityName": "JOY SMITH",
+        "entityType": "Person",
+        "matchScore": 0.61538464,
+        "matchType": "phonetic",
+        "dataset": "us_sam_exclusions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [
+          "us"
+        ],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "us_sam_exclusions"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/NK-dMUdYJEKUmyvnphXeGdpL3/"
+      },
+      {
+        "entityId": "us-medca-9dadcca427a1bc2a05a8bb1630561697d6f0f5a4",
+        "entityName": "John Philip Smith",
+        "entityType": "Person",
+        "matchScore": 0.6111111,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [],
+        "remarks": "Authority: Department of Health Care Services | Listed: 2014-07-01",
+        "identifiers": [
+          {
+            "type": "registration",
+            "value": "G35007"
+          }
+        ]
+      }
+    ]
+  },
+  "isTestMode": false,
+  "processingTimeMs": 12324,
+  "createdAt": "2026-05-28T18:55:20.853Z",
+  "autoCaseId": "cc164c11-9050-44c9-8f4f-63e968a09e91"
+}

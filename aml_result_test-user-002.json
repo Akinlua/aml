@@ -1,0 +1,511 @@
+{
+  "id": "59314e9c-ad01-4907-84a1-a3aabde9ee8f",
+  "status": "completed",
+  "query": {
+    "fullName": "Kim Jong Un",
+    "dateOfBirth": "1984-01-08",
+    "country": "KP",
+    "type": "individual",
+    "screeningType": "combined"
+  },
+  "result": {
+    "riskLevel": "critical",
+    "riskScore": 100,
+    "matchCount": 20,
+    "matches": [
+      {
+        "entityId": "OFAC-SDN-20157",
+        "entityName": "KIM, Jong Un",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "ofac_sdn",
+        "categories": [
+          "sanction"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": [
+          "DPRK3"
+        ],
+        "remarks": "-0-"
+      },
+      {
+        "entityId": "Q56226",
+        "entityName": "Kim Jong-un",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "opensanctions",
+        "categories": [
+          "export.control",
+          "role.pep",
+          "debarment",
+          "sanction"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u91d1\u6b63\u6069",
+          "Kim Jong Un",
+          "\u0995\u09bf\u09ae \u099c\u0982 \u0989\u09a8",
+          "\u10d9\u10d8\u10db \u10e9\u10d4\u10dc \u10d8\u10dc\u10d8",
+          "\u0915\u093f\u092e \u091c\u094b\u0902\u0917 \u0909\u0928",
+          "Kim Xhong-Un",
+          "Kims \u010conins",
+          "\u039a\u03b9\u03bc \u0393\u03b9\u03bf\u03bd\u03b3\u03ba-\u03bf\u03c5\u03bd",
+          "Kim D\u017eong Un",
+          "Kim \u00c7en In"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": true,
+        "programs": [
+          "DPRK3",
+          "US-NK",
+          "Reciprocal"
+        ],
+        "remarks": "Reason: Executive Order 13722 (North Korea) | Authority: Office of Foreign Assets Control | Program: DPRK3 | Provisions: DPRK3, Block | Summary: Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions: North Korea Sanctions Regulations section 510.214 /// Authority: TREAS-OFAC | Program: Reciprocal | Provisions: Prohibition/Restriction | Listed: 2025-02-18 | Summary: PII data has been masked from view",
+        "sourceUrl": "https://www.cia.gov/the-world-factbook/countries/korea-north; https://www.cia.gov/resources/world-leaders/foreign-governments/korea-north; https://sanctionssearch.ofac.treas.gov/Details.aspx?id=20157",
+        "identifiers": [
+          {
+            "type": "unique_entity_id",
+            "value": "RVAXCBRK2CF4"
+          }
+        ]
+      },
+      {
+        "entityId": "TRADE-GOV-CSL-20157",
+        "entityName": "KIM, Jong Un",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "ofac_sdn",
+        "categories": [
+          "sanction"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": [
+          "DPRK3"
+        ],
+        "sourceUrl": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
+        "identifiers": [
+          {
+            "type": "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions:",
+            "value": "North Korea Sanctions Regulations section 510.214"
+          },
+          {
+            "type": "Secondary sanctions risk:",
+            "value": "North Korea Sanctions Regulations, sections 510.201 and 510.210"
+          }
+        ]
+      },
+      {
+        "entityId": "Q56226",
+        "entityName": "Jong Un KIM",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "us_sam_exclusions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [
+          "kp"
+        ],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "us_sam_exclusions"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/Q56226/"
+      },
+      {
+        "entityId": "kprusi-c028d105d9b484941c81e05a99b396deed11d5c7",
+        "entityName": "Kim Jong Un",
+        "entityType": "Person",
+        "matchScore": 1,
+        "matchType": "exact",
+        "dataset": "opensanctions",
+        "categories": [
+          "sanction.linked"
+        ],
+        "countries": [],
+        "aliases": [
+          "Kim Jung Un",
+          "\uae40\uc815\uc740"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": [],
+        "sourceUrl": "https://www.nknews.org/pro/nk-leadership-tracker/elitesbio/kim-jong-un"
+      },
+      {
+        "entityId": "cz-person-jong-sun-kim-4e894ff9df04d1f4c2b31595064c6eefa7721c6b",
+        "entityName": "JONG SUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-sun-kim-4e894ff9df04d1f4c2b31595064c6eefa7721c6b/"
+      },
+      {
+        "entityId": "us-cia-korea-north-kim-jong-sun-member-spa-standing-committee",
+        "entityName": "KIM Jong Sun",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [],
+        "sourceUrl": "https://www.cia.gov/resources/world-leaders/foreign-governments/korea-north"
+      },
+      {
+        "entityId": "cz-person-jong-sun-kim-f9b259934013cf78baaff8e95a3892d5dafef339",
+        "entityName": "JONG SUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-sun-kim-f9b259934013cf78baaff8e95a3892d5dafef339/"
+      },
+      {
+        "entityId": "cz-person-jong-sun-kim-99f520f0c5bba20ca56c376d999103cd8d6d884c",
+        "entityName": "JONG SUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-sun-kim-99f520f0c5bba20ca56c376d999103cd8d6d884c/"
+      },
+      {
+        "entityId": "cz-person-jong-sun-kim-03c3f271bddd33869d4dce937e0cbb792a5873fb",
+        "entityName": "Jong Sun Kim",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-sun-kim-03c3f271bddd33869d4dce937e0cbb792a5873fb/"
+      },
+      {
+        "entityId": "cz-person-jong-sun-kim-ac32333199aa5854fc96b23da6c394416f4c4871",
+        "entityName": "JONG SUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.6666667,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-sun-kim-ac32333199aa5854fc96b23da6c394416f4c4871/"
+      },
+      {
+        "entityId": "Q117012326",
+        "entityName": "Kim Jong-ju",
+        "entityType": "Person",
+        "matchScore": 0.64285713,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "sanction.linked",
+          "role.rca"
+        ],
+        "countries": [],
+        "aliases": [
+          "\uae40\uc815\uc8fc",
+          "\u041a\u0438\u043c \u0427\u0435\u043d \u0427\u0436\u0443",
+          "\u91d1\u9818\u4e3b",
+          "Kim \u010cong-\u010du",
+          "\u91d1\u6b63\u4e3b",
+          "Kim Ju-un",
+          "Kim Jong Ju",
+          "\uae40\uc8fc\uc740"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": []
+      },
+      {
+        "entityId": "cz-person-jongun-kim-e341e5df82bd875bf99a900df3168acdce5d2ff3",
+        "entityName": "JONGUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.64285713,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jongun-kim-e341e5df82bd875bf99a900df3168acdce5d2ff3/"
+      },
+      {
+        "entityId": "Q10855885",
+        "entityName": "Kim Jong-im",
+        "entityType": "Person",
+        "matchScore": 0.64285713,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "Kim J\u014fng Im",
+          "\u91d1\u6b63\u4efb",
+          "\uae40\uc815\uc784",
+          "Kim Jong Im"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q6408795",
+        "entityName": "Kim Hyun-jong",
+        "entityType": "Person",
+        "matchScore": 0.625,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep",
+          "role.diplo"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u0643\u064a\u0645 \u0647\u064a\u0648\u0646 \u0686\u0648\u0646\u062c",
+          "\uae40\ud604\uc885",
+          "\u91d1\u9249\u5b97",
+          "Kim Hyun-Chong Korea",
+          "Kim Hyun-Chong",
+          "\u30ad\u30e0\u30fb\u30d2\u30e7\u30f3\u30b8\u30e7\u30f3"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "cz-person-jong-hyun-kim-9ce1e28ad4be0973c7c061dda4f74c1a33557016",
+        "entityName": "JONG HYUN KIM",
+        "entityType": "Person",
+        "matchScore": 0.625,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-jong-hyun-kim-9ce1e28ad4be0973c7c061dda4f74c1a33557016/"
+      },
+      {
+        "entityId": "Q85010042",
+        "entityName": "Kim Jong-ha",
+        "entityType": "Person",
+        "matchScore": 0.6,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\uae40\uc885\ud558",
+          "\u91d1\u937e\u6cb3"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "NK-hBUB9ABPuedMjBBNVttLjD",
+        "entityName": "Tong-Un Kim",
+        "entityType": "Person",
+        "matchScore": 0.6,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "sanction"
+        ],
+        "countries": [],
+        "aliases": [
+          "Tong Un Kim",
+          "Kim Tong Un",
+          "\uae40\ub3d9\uc6b4",
+          "KIM Tong-un",
+          "KIM Tong Un",
+          "\uae40\ub3d9\uc6b4",
+          "Tong Un Kim"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": [
+          "PRK",
+          "EU-PRK",
+          "(UE) 2022/1331 du 28/07/2022 (ONU Cor\u00e9e du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509)",
+          "(UE) 2020/1129 du 30/07/2020 (UE Cor\u00e9e du Nord - R\u00e8glement (UE) 2017/1509)",
+          "(UE) 2021/1300 du 05/08/2021 (UE Cor\u00e9e du Nord - R\u00e8glement (UE) 2017/1509)",
+          "(UE) 2017/1509 du 30/08/2017- (UE Cor\u00e9e du Nord - R\u00e8glement (UE) 2017/1509)",
+          "UN-SC1718",
+          "The Democratic People's Republic of Korea (Sanctions) (EU Exit) Regulations 2019",
+          "GB-DPRK",
+          "Democratic People's Republic of Korea"
+        ],
+        "remarks": "Reason: 2022/1331 (OJ L201) | Authority: Federal Public Service Finance | Program: PRK | Listed: 2022-08-01 /// Reason: 2022/1331 (OJ L201) | Authority: Federal Public Service Finance | Listed: 2022-08-01 /// Reason: 2022/1331 (OJ L201) | Authority: Directorate\u2011General for Financial Stability, Financial Services and Capital Markets Union | Program: PRK | Listed: 2022-08-01 /// Reason: Council Decision concerning restrictive measures against the Democratic People's Republic of Korea and repealing Decision 2013/183/CFSP | Authority: Council of the European Union /// Reason: Council Decision concerning restrictive measures against the Democratic People\u2019s Republic of Korea | Authority: Council of the European Union",
+        "sourceUrl": "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=2498; https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022R1331; https://www.nknews.org/pro/nk-leadership-tracker/elitesbio/kim-tong-un",
+        "identifiers": [
+          {
+            "type": "national_id",
+            "value": "554410660"
+          }
+        ]
+      },
+      {
+        "entityId": "kprusi-c502b49c58a1a88130184e104308e921b9cffa18",
+        "entityName": "Kim Jong Su",
+        "entityType": "Person",
+        "matchScore": 0.6,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "sanction.linked"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": true,
+        "isPEP": false,
+        "programs": []
+      },
+      {
+        "entityId": "Q98704246",
+        "entityName": "Kim Jong-ho",
+        "entityType": "Person",
+        "matchScore": 0.6,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u91d1\u6b63\u6d69",
+          "\uae40\uc815\ud638"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      }
+    ]
+  },
+  "isTestMode": false,
+  "processingTimeMs": 2078,
+  "createdAt": "2026-05-28T18:55:23.795Z",
+  "autoCaseId": "40345f8c-78ae-4b7e-b8c1-67b2682e4d10"
+}

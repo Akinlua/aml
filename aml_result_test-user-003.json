@@ -1,0 +1,433 @@
+{
+  "id": "848fc5c0-be06-4d52-9285-9b4ed8e36223",
+  "status": "completed",
+  "query": {
+    "fullName": "John Doe",
+    "dateOfBirth": "1980-01-01",
+    "country": "US",
+    "type": "individual",
+    "screeningType": "combined"
+  },
+  "result": {
+    "riskLevel": "high",
+    "riskScore": 60,
+    "matchCount": 20,
+    "matches": [
+      {
+        "entityId": "Q6210536",
+        "entityName": "Joe John",
+        "entityType": "Person",
+        "matchScore": 0.6,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep",
+          "role.judge"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0648 \u064a\u0648\u062d\u0646\u0627",
+          "\u0414\u0436\u043e \u0414\u0436\u043e\u043d",
+          "J. John",
+          "J.R. John",
+          "John, J."
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [],
+        "sourceUrl": "https://pluralpolicy.com/app/person/d681e650-a61c-4c78-9117-e98f7525eb6c"
+      },
+      {
+        "entityId": "plural-21f6cc17b1489c2833fe34badb218cd54dfe8676",
+        "entityName": "John Doll",
+        "entityType": "Person",
+        "matchScore": 0.5833333,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "Doll, J.",
+          "J. Doll"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [],
+        "sourceUrl": "https://pluralpolicy.com/app/person/b2e4bec5-55fb-4bd2-a0f1-728997f9e780"
+      },
+      {
+        "entityId": "Q6229968",
+        "entityName": "John Dowd",
+        "entityType": "Person",
+        "matchScore": 0.5833333,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u0414\u0436\u043e\u043d \u0414\u0430\u0443\u0434",
+          "John Robert Arthur Dowd"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q6229671",
+        "entityName": "John Doll",
+        "entityType": "Person",
+        "matchScore": 0.5833333,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q66901844",
+        "entityName": "John Dorn",
+        "entityType": "Person",
+        "matchScore": 0.5833333,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "John Willard Dorn"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q267074",
+        "entityName": "John Donahoe",
+        "entityType": "Person",
+        "matchScore": 0.5714286,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "poi",
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u05d2'\u05d5\u05df \u05d3\u05d5\u05e0\u05d4\u05d9\u05d5",
+          "\u062c\u0648\u0646 \u062f\u0648\u0646\u0627\u0647\u0648",
+          "\u7ea6\u7ff0\u00b7\u591a\u7eb3\u970d",
+          "\u062c\u0627\u0646 \u062f\u0627\u0646\u0627\u0647\u0648",
+          "\u062c\u0648\u06c1\u0646 \u0688\u0648\u0646\u0627\u06c1\u0648",
+          "John J Donahoe II",
+          "John J. Donahoe II",
+          "John Joseph Donahoe II"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "cz-person-john-doyle-dad0eb68b2cbf34c2708964340163d43d9e08fa4",
+        "entityName": "JOHN DOYLE",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "cz_business_register",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "cz_business_register"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/cz-person-john-doyle-dad0eb68b2cbf34c2708964340163d43d9e08fa4/"
+      },
+      {
+        "entityId": "plural-7b16177d2e70ad6b6c0768fe04e173ea1ef78ccb",
+        "entityName": "John Doyle",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [],
+        "sourceUrl": "https://pluralpolicy.com/app/person/bfe2ce7b-af36-4542-9455-2ab56ab62653"
+      },
+      {
+        "entityId": "gb-coh-c7n6i95l5umnb129bossv0adbia",
+        "entityName": "John DOYLE",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "gb_coh_disqualified",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "gb_coh_disqualified"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/gb-coh-c7n6i95l5umnb129bossv0adbia/"
+      },
+      {
+        "entityId": "usplum-78bf601bce7cce9ee8e79fcbe4b0161d2a79dbf8",
+        "entityName": "JOHN DOYLE",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q6230040",
+        "entityName": "John Doyle",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0627\u0646 \u062f\u0648\u06cc\u0644",
+          "\u099c\u09a8 \u09a1\u09af\u09bc\u09c7\u09b2",
+          "\u0414\u0436\u043e\u043d \u0414\u043e\u0439\u043b",
+          "\u062c\u0648\u0646 \u062f\u0648\u064a\u0644",
+          "Robert John Doyle"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q65030879",
+        "entityName": "John Doody",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep",
+          "mil"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "usplum-34d11425c9782c26b7448064968c94261337d0b8",
+        "entityName": "JOHN DOBES",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "oo-e701773ef831f50470d640e97221822b21f47c48",
+        "entityName": "John Doyle",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "sk_rpvs",
+        "categories": [
+          "kyb"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "sk_rpvs"
+        ],
+        "sourceUrl": "https://www.opensanctions.org/entities/oo-e701773ef831f50470d640e97221822b21f47c48/"
+      },
+      {
+        "entityId": "Q6228137",
+        "entityName": "John D. Doak",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "gb-coh-c7n6i95l5umnb129bossv0adbia",
+        "entityName": "John DOYLE",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "corp.disqual"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [],
+        "remarks": "Reason: description_identifier: conviction of indictable offence; act: company directors disqualification act 1986; section: 2 | Authority: The Insolvency Service | Listed: 2019-03-07",
+        "sourceUrl": "https://find-and-update.company-information.service.gov.uk/disqualified-officers/natural/C7N6i95L5umnb129bOsSv0AdbiA"
+      },
+      {
+        "entityId": "Q25184096",
+        "entityName": "John Dolan",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [
+          "\u062c\u0648\u0646 \u062f\u0648\u0644\u0627\u0646"
+        ],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "Q6229837",
+        "entityName": "John Dorso",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": []
+      },
+      {
+        "entityId": "us-dos-john-dobes",
+        "entityName": "John Dobes",
+        "entityType": "Person",
+        "matchScore": 0.53846157,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "role.pep"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": true,
+        "programs": [],
+        "sourceUrl": "https://www.state.gov/biographies/john-dobes/"
+      },
+      {
+        "entityId": "us-fed-excl-john-r-doty-55101-st-paul",
+        "entityName": "JOHN R. DOTY",
+        "entityType": "Person",
+        "matchScore": 0.5,
+        "matchType": "phonetic",
+        "dataset": "opensanctions",
+        "categories": [
+          "debarment"
+        ],
+        "countries": [],
+        "aliases": [],
+        "birthDates": [],
+        "positions": [],
+        "isSanctioned": false,
+        "isPEP": false,
+        "programs": [
+          "Reciprocal"
+        ],
+        "remarks": "Authority: OPM | Program: Reciprocal | Provisions: Ineligible (Proceedings Completed) | Listed: 1999-03-04 /// Authority: HHS | Program: Reciprocal | Provisions: Prohibition/Restriction | Listed: 1998-10-23 | Summary: Excluded by the Department of Health and Human Services from participation in all Federal health care programs pursuant to 42 U.S.C. \u00a7 1320a-7 or other sections of the Social Security Act, as amended and codified in Chapter 7 of Title 42 of the United States Code (the scope and effect of Federal health care program exclusions is described in 42 C.F.R. \u00a7 1001.1901)."
+      }
+    ]
+  },
+  "isTestMode": false,
+  "processingTimeMs": 5297,
+  "createdAt": "2026-05-28T18:56:00.504Z"
+}
